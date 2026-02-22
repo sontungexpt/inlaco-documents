@@ -1,0 +1,11 @@
+@startuml
+left to right direction
+
+actor ExternalUser
+
+ExternalUser --> (View Job Openings)
+ExternalUser --> (Submit Job Application)
+ExternalUser --> (View Crew Hiring Terms)
+ExternalUser --> (Submit Crew Contracts)
+
+@enduml

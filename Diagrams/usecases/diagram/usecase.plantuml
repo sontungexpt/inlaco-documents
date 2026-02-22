@@ -1,0 +1,54 @@
+@startuml
+left to right direction
+
+!define ADMINISTRATOR "Administrator"
+!define CREW_MEMBER "Crew Member"
+!define EXTERNAL_USER "External User"
+
+actor User
+actor ADMINISTRATOR
+actor CREW_MEMBER
+actor EXTERNAL_USER
+
+User --> (Đăng ký)
+User --> (Đăng nhập)
+User --> (Quên mật khẩu)
+User --> (Đổi mật khẩu)
+
+' Administrator Use Cases
+ADMINISTRATOR --> (Chỉnh sửa role tài khoản)
+ADMINISTRATOR --> (Cấp tài khoản cho nhân sự)
+ADMINISTRATOR --> (Xem danh sách thuyền viên)
+ADMINISTRATOR --> (Lọc thuyền viên)
+ADMINISTRATOR --> (Tìm kiếm thuyền viên)
+ADMINISTRATOR --> (Chỉnh sửa danh sách thuyền viên)
+ADMINISTRATOR --> (Nhập thông tin thuyền viên mới)
+ADMINISTRATOR --> (Xem thông tin chi tiết thuyền viên)
+ADMINISTRATOR --> (Chỉnh sửa thông tin thuyền viên)
+ADMINISTRATOR --> (Thay đổi cấp bậc thuyền viên)
+ADMINISTRATOR --> (Quản lý lương cấp bậc thuyền viên)
+ADMINISTRATOR --> (Điều động thuyền viên)
+ADMINISTRATOR --> (Xuất danh sách thuyền viên ra file Excel)
+ADMINISTRATOR --> (Đăng thông tin tuyển dụng thuyền viên)
+ADMINISTRATOR --> (Tiếp nhận hồ sơ ứng tuyển thuyền viên)
+ADMINISTRATOR --> (Tiếp nhận và xem hợp đồng thuê thuyền viên)
+ADMINISTRATOR --> (Tạo các khóa học đào tạo)
+ADMINISTRATOR --> (Tạo mới hợp đồng theo mẫu)
+ADMINISTRATOR --> (Lưu trữ và thêm phụ lục hợp đồng)
+ADMINISTRATOR --> (Xem thông tin chi tiết hợp đồng)
+ADMINISTRATOR --> (Tìm kiếm/Lọc hợp đồng)
+ADMINISTRATOR --> (Thông báo mốc thời gian hợp đồng)
+
+' Crew Member Use Cases
+CREW_MEMBER --> (Xem danh sách thuyền viên)
+CREW_MEMBER --> (Xem thông tin chi tiết thuyền viên)
+CREW_MEMBER --> (Xem lịch điều động)
+CREW_MEMBER --> (Đăng ký khóa học đào tạo)
+
+' External User Use Cases
+EXTERNAL_USER --> (Xem hoạt động tuyển dụng gần đây)
+EXTERNAL_USER --> (Nộp hồ sơ ứng tuyển)
+EXTERNAL_USER --> (Xem thông tin và điều khoản thuê thuyền viên)
+EXTERNAL_USER --> (Gửi hợp đồng thuê thuyền viên)
+
+@enduml

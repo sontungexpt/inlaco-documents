@@ -1,0 +1,22 @@
+@startuml
+left to right direction
+
+actor Administrator
+
+Administrator --> (Manage Crew Members)
+Administrator --> (Crew Assignment)
+Administrator --> (Export Crew Data)
+
+' Manage Crew Members includes:
+
+' Xem danh sách thuyền viên (View crew)
+' Lọc, tìm kiếm thuyền viên (Search and filter)
+' Chỉnh sửa danh sách, thông tin (Edit crew)
+' Nhập thông tin thuyền viên mới (Add new crew members)
+' Crew Assignment includes:
+
+' Điều động thuyền viên (Crew deployment and transfer)
+' Export Crew Data includes exporting crew info to Excel.
+
+
+@enduml

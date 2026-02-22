@@ -1,0 +1,20 @@
+
+@startuml
+left to right direction
+
+actor Administrator
+
+Administrator --> (Manage Recruitment)
+Administrator --> (Manage Contracts)
+
+' Manage Recruitment includes:
+
+' Đăng thông tin tuyển dụng thuyền viên (Post job openings)
+' Tiếp nhận hồ sơ ứng tuyển (Receive applications)
+'
+' Manage Contracts includes:
+
+' Tạo mới hợp đồng (Create contracts)
+' Xem, lưu trữ, thêm phụ lục hợp đồng (View and update contracts)
+
+@enduml

@@ -1,0 +1,14 @@
+@startuml
+left to right direction
+
+actor Administrator
+
+Administrator --> (Manage User Accounts)
+Administrator --> (Manage Roles)
+
+' Manage User Accounts now includes:
+
+' Cấp tài khoản cho nhân sự (Create accounts)
+' Chỉnh sửa role tài khoản (Edit roles)
+'
+@enduml

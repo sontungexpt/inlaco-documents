@@ -1,0 +1,14 @@
+
+@startuml
+left to right direction
+actor CrewMember
+
+CrewMember --> (View Crew Details)
+CrewMember --> (View Assignment Schedule)
+CrewMember --> (Register for Training)
+
+' View Crew Details: Includes viewing crew members' info.
+' View Assignment Schedule: See deployment schedule.
+' Register for Training: Register for training courses.
+
+@enduml
